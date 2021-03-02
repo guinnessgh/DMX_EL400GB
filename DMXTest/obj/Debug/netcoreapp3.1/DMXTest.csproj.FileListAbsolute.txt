@@ -1,0 +1,15 @@
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\DMXTest.exe
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\DMXTest.deps.json
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\DMXTest.runtimeconfig.json
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\DMXTest.runtimeconfig.dev.json
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\DMXTest.dll
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\DMXTest.pdb
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\obj\Debug\netcoreapp3.1\DMXTest.csprojAssemblyReference.cache
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\obj\Debug\netcoreapp3.1\DMXTest.AssemblyInfoInputs.cache
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\obj\Debug\netcoreapp3.1\DMXTest.AssemblyInfo.cs
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\obj\Debug\netcoreapp3.1\DMXTest.csproj.CoreCompileInputs.cache
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\obj\Debug\netcoreapp3.1\DMXTest.dll
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\obj\Debug\netcoreapp3.1\DMXTest.pdb
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\obj\Debug\netcoreapp3.1\DMXTest.genruntimeconfig.cache
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\K8062\FASTTime32.dll
+C:\Users\Martyn\source\repos\DMXTest\DMXTest\bin\Debug\netcoreapp3.1\K8062\K8062D.dll
