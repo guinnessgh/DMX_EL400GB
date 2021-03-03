@@ -192,12 +192,13 @@ namespace DMXTest
 
         public enum Zoom
         {
-            ZoomSmall = 34,
-            ZoomMedium = 36,
-            ZoomLarge = 42,
-            ZoomXLarge = 48,
-            ZoomXXLarge = 54,
-            ZoomXXXLarge = 60,
+            None = 1,
+            ZoomSmallest = 34,
+            ZoomSmall = 36,
+            ZoomMedium = 42,
+            ZoomLarge = 48,
+            ZoomLarger = 54,
+            ZoomLargest = 60,
             AutoZoomSlow = 93,
             AutoZoomFast = 106,
             AutoZoomFaster = 120,

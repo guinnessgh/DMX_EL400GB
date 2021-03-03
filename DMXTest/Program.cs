@@ -64,12 +64,14 @@ namespace DMXTest
             using var ctr = new Controller(MAX_CHANNEL_COUNT, Mode.Off);
             ctr.SequenceEvent += delegate (object sender, SequenceInfo sequenceInfo) { WriteConsoleOutput(sequenceInfo); };
             ctr.RotationEvent += delegate (object sender, RotationInfo rotationInfo) { WriteConsoleOutput(rotationInfo); };
+            ctr.ZoomEvent += delegate (object sender, Zoom zoom) { WriteConsoleOutput(zoom); };
+            ctr.ColourEvent += delegate (object sender, Colour colour) { WriteConsoleOutput(colour); };
 
             // Sequence Start:
             // ...
             ctr.SetPattern(Pattern.Square, Colour.MultiStaticYGBW);
-            ctr.SetModifier(Modifier.Zoom, (int)Zoom.AutoZoomFast); 
-            ctr.Rotate(Direction.Clockwise, 720, 30000);
+            ctr.SetZoom(Zoom.AutoZoomFast); 
+            ctr.Rotate(Direction.Clockwise, 720, 10000);
 
         }
 
@@ -84,10 +86,9 @@ namespace DMXTest
              Console.ForegroundColor = originalColour;
         }
 
-        private static void WriteConsoleOutput(RotationInfo rotationInfo)
-        {
-            Console.Write($"\rRotation {rotationInfo.Direction} Count {rotationInfo.RotationCount} Angle {rotationInfo.Angle}   ");
-        }
+        private static void WriteConsoleOutput(RotationInfo rotationInfo) => Console.Write($"\rRotation {rotationInfo.Direction} Count {rotationInfo.RotationCount} Angle {rotationInfo.Angle}   ");
+        private static void WriteConsoleOutput(Zoom zoom) => Console.WriteLine($"Zoom {zoom}");
+        private static void WriteConsoleOutput(Colour colour) => Console.WriteLine($"Colour {colour}");
 
         private static ConsoleColor ColourToConsoleColor(Colour colour)
         {

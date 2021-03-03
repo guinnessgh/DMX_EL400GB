@@ -35,6 +35,8 @@ namespace DMXTest
 
         public event EventHandler<SequenceInfo> SequenceEvent;
         public event EventHandler<RotationInfo> RotationEvent;
+        public event EventHandler<Zoom> ZoomEvent;
+        public event EventHandler<Colour> ColourEvent;
 
         public Mode Mode { get; set; }
         private int _currentRotation = 0;
@@ -93,6 +95,13 @@ namespace DMXTest
         public void SetColour(Colour colour)
         {
             SetData((int)Modifier.Colour, (int)colour);
+            ColourEvent?.Invoke(this, colour);
+        }
+
+        public void SetZoom(Zoom zoom)
+        {
+            SetData((int)Modifier.Zoom, (int)zoom);
+            ZoomEvent?.Invoke(this, zoom);
         }
 
         public void SetModifier(Modifier modifier, int value)
